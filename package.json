@@ -32,7 +32,7 @@
     "dotenv": "^16.1.4",
     "lodash": "^4.17.21",
     "node-fetch": "^3.3.1",
-    "sanitize-html": "^2.10.0"
+    "sanitize-html": "^2.18.2"
   },
   "dependencies": {
   }
